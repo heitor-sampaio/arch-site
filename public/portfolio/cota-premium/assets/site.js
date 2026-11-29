@@ -98,6 +98,25 @@
     }
   }
 
+  // Section slider: the range input drives one CSS variable; a one-time nudge shows it can be dragged.
+  function initViewer() {
+    const viewer = $('#viewer');
+    const range = $('.viewer-range', viewer);
+    const stopNudge = () => viewer.classList.remove('nudge');
+    range.addEventListener('input', () => {
+      stopNudge();
+      viewer.style.setProperty('--cut', `${range.value}%`);
+    });
+    viewer.addEventListener('animationend', stopNudge);
+    if (reduced) return;
+    const io = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      viewer.classList.add('nudge');
+      io.disconnect();
+    }, { threshold: 0.6 });
+    io.observe(viewer);
+  }
+
   // The form has no backend: it opens the visitor's e-mail app with everything filled in.
   function initForm() {
     const form = $('#contact-form');
@@ -121,5 +140,6 @@
   initReveal();
   initChapters();
   initExplode();
+  initViewer();
   initForm();
 })();
