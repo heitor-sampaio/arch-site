@@ -154,7 +154,7 @@ function initForm() {
       data.get("mensagem"),
     ].join("\n");
     const subject = `Pedido de proposta — ${data.get("nome") || "site"}`;
-    location.href = `mailto:atendimento@reiengenhariaearquitetura.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   });
 }
 
