@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Móveis Planejados em Palhoça e Grande Florianópolis | Canan</title>
+<meta name="description" content="Móveis planejados sob medida em Palhoça (SC): cozinhas, closets, dormitórios, salas e home office na Grande Florianópolis. Projeto, fabricação e instalação.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://www.archlabs.com.br/portfolio/canan-moveis-abrir/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e0c0b'/%3E%3Crect x='40' y='18' width='5' height='28' rx='2' fill='%23e05a26'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Canan Móveis">
+<meta property="og:url" content="https://www.archlabs.com.br/portfolio/canan-moveis-abrir/">
+<meta property="og:title" content="Canan Móveis — Móveis planejados em Palhoça e Grande Florianópolis">
+<meta property="og:description" content="Cozinhas, closets, dormitórios e salas sob medida. Projeto, fabricação e instalação.">
+<meta property="og:image" content="https://www.archlabs.com.br/portfolio/canan-moveis-abrir/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e0c0b">
+<meta name="geo.region" content="BR-SC">
+<meta name="geo.placename" content="Palhoça">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" as="font" type="font/woff2" href="/portfolio/canan-moveis-abrir/fonts/instrument-sans.woff2" crossorigin>
+<link rel="preload" as="image" href="/portfolio/canan-moveis-abrir/img/stock/closet-led.webp">
+<style>
+@font-face{font-family:"Instrument Sans";font-style:normal;font-display:swap;font-weight:400 700;font-stretch:75% 100%;src:url(/portfolio/canan-moveis-abrir/fonts/instrument-sans.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/*
+IDEIA    "Abrir e fechar". Um móvel planejado é julgado no que se abre e no que se fecha.
+         O site mostra o que fica dentro das gavetas, deixa a pessoa sentir uma gaveta que
+         fecha sozinha, devagar, e abrir uma porta de amostra no acabamento que escolher.
+IMAGENS  fotos do Unsplash ilustram a ideia (clima, texturas, detalhes) e têm crédito no rodapé;
+         as obras da Canan aparecem numa seção própria, com aviso de que são fotos reais.
+MOVIMENTO (emilkowalski/skills)
+         - nada se move com a rolagem; cada movimento nasce de um toque ou da chegada à página;
+         - a curva de gaveta (--ease-drawer) é a assinatura: sai rápido, termina devagar;
+         - nada abre sozinho: portas e gavetas só se movem quando a pessoa toca.
+COR      quase preto quente, osso, a madeira e a luz das fotos; o laranja do logo como único destaque.
+TIPO     Instrument Sans, estreita no display.
+*/
+:root{
+  --bg:#0e0c0b;--bg2:#161311;--ink:#f1ebe3;--mute:#a89f94;--line:rgba(241,235,227,.14);
+  --paper:#efe9e1;--paper-ink:#151210;--paper-mute:#5e564e;--paper-line:rgba(21,18,16,.12);
+  --accent:#e05a26;
+  --ease-out:cubic-bezier(0.23,1,0.32,1);
+  --ease-in-out:cubic-bezier(0.77,0,0.175,1);
+  --ease-drawer:cubic-bezier(0.32,0.72,0,1);
+  --gutter:max(4.5vw,20px);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{margin:0;font-weight:600;line-height:1;text-wrap:balance}
+h2{font-size:clamp(38px,5.4vw,80px);font-stretch:80%;letter-spacing:-.03em}
+h3{font-size:22px;letter-spacing:-.01em}
+p{margin:0}
+.lead{color:var(--mute);max-width:52ch}
+.wrap{max-width:1400px;margin:0 auto;padding:0 var(--gutter)}
+.sec{padding:clamp(96px,12vw,180px) 0}
+.label{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--mute);margin-bottom:22px}
+.label::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--accent)}
+.light{background:var(--paper);color:var(--paper-ink)}
+.light .lead,.light .label{color:var(--paper-mute)}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+.light .note{color:var(--paper-mute)}
+
+/* botões: resposta na pressão (animate/recipes: button press) */
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 24px;border-radius:2px;border:1px solid currentColor;background:none;color:inherit;font:600 16px "Instrument Sans",sans-serif;text-decoration:none;cursor:pointer;touch-action:manipulation;user-select:none;transition:transform 160ms var(--ease-out),background-color 200ms ease,color 200ms ease,border-color 200ms ease}
+.btn:active{transform:scale(.97)}
+.btn.solid{background:var(--accent);border-color:var(--accent);color:#160a04}
+.btn .pull{width:3px;height:16px;border-radius:2px;background:currentColor;opacity:.7}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* navegação: material translúcido sobre a foto (apple-design §12) */
+.nav{position:fixed;inset:0 0 auto;z-index:40;display:flex;align-items:center;gap:28px;padding:16px var(--gutter);background:rgba(14,12,11,.42);-webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);color:var(--ink)}
+.logo{text-decoration:none;font-weight:700;font-size:19px;letter-spacing:.08em;display:flex;align-items:center;gap:10px}
+.logo i{width:4px;height:20px;border-radius:2px;background:var(--accent)}
+.nav nav{display:flex;gap:26px;margin-left:auto}
+.nav nav a{font-size:15px;color:rgba(241,235,227,.75);text-decoration:none;transition:color 200ms ease}
+.nav .btn{min-height:42px;padding:0 16px;font-size:15px}
+@media(max-width:900px){.nav nav{display:none}.nav .btn{margin-left:auto}}
+@media(prefers-reduced-transparency:reduce){.nav{background:var(--bg);backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+/* TOPO */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;isolation:isolate;background:#0b0908}
+.hero-bg{position:absolute;inset:0;z-index:-2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,9,8,.35),rgba(11,9,8,0) 30%,rgba(11,9,8,.3) 50%,rgba(11,9,8,.92))}
+.hero-text{position:absolute;left:var(--gutter);right:var(--gutter);bottom:clamp(36px,7svh,72px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 64px;align-items:end}
+.hero h1{font-size:clamp(44px,7vw,120px);font-stretch:78%;letter-spacing:-.035em;line-height:.95}
+.hero .lead{color:rgba(241,235,227,.82);font-size:18px}
+.ctas{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+@media(max-width:860px){.hero-text{grid-template-columns:1fr}.hero .lead{font-size:16px}}
+
+/* entrada curta em sequência: o título lidera, o resto acompanha (choreograph: lead e support) */
+@keyframes lift{from{opacity:0;transform:translateY(16px)}}
+@keyframes fade{from{opacity:0}}
+.hero .label{animation:fade 500ms ease 80ms backwards}
+.hero h1{animation:lift 700ms var(--ease-out) 120ms backwards}
+.hero .lead{animation:lift 600ms var(--ease-out) 240ms backwards}
+.hero .ctas{animation:lift 600ms var(--ease-out) 300ms backwards}
+
+/* INTRODUÇÃO */
+.intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,6vw,110px);align-items:center}
+.intro .big{font-size:clamp(26px,2.9vw,42px);line-height:1.2;font-stretch:88%;letter-spacing:-.02em;font-weight:500}
+.facts{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}
+.facts b{display:block;font-weight:600;margin-bottom:4px}
+.facts span{color:var(--mute);font-size:16px}
+.intro figure{margin:0}
+.intro figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+@media(max-width:860px){.intro{grid-template-columns:1fr}.facts{grid-template-columns:1fr}}
+
+/* POR DENTRO */
+.inside-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.inside-grid figure{margin:0}
+.inside-grid .frame{overflow:hidden;border-radius:3px;background:#000}
+.inside-grid img{width:100%;aspect-ratio:3/4;object-fit:cover;transition:transform 400ms var(--ease-out)}
+.inside-grid figcaption{padding-top:14px}
+.inside-grid figcaption b{display:block;font-weight:600}
+.inside-grid figcaption span{color:var(--mute);font-size:15px}
+@media(max-width:1000px){.inside-grid{grid-template-columns:1fr 1fr}}
+
+/* ABRE LEVE, FECHA DEVAGAR */
+.soft{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,110px);align-items:center}
+.soft > figure{margin:0}
+.soft > figure img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:3px}
+.soft .lead{margin-top:22px}
+.demo{margin-top:40px;display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:24px;align-items:end}
+.unit{position:relative;background:#d9d2c8;border-radius:3px;padding:10px;aspect-ratio:16/10;overflow:hidden}
+.unit .contents{position:absolute;left:10px;right:10px;top:10px;height:62%;border-radius:2px;overflow:hidden;background:#000}
+.unit .contents img{width:100%;height:100%;object-fit:cover}
+#softDrawer{position:absolute;left:10px;right:10px;top:10px;height:calc(100% - 20px);border:0;border-radius:2px;cursor:pointer;touch-action:manipulation;
+  background:linear-gradient(180deg,#fbfaf8,#ece8e2);box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 10px 30px -12px rgba(0,0,0,.35);
+  transition:transform 1500ms var(--ease-drawer)}
+#softDrawer .grip{position:absolute;left:50%;top:22px;width:34%;height:5px;transform:translateX(-50%);border-radius:3px;background:var(--accent)}
+#softDrawer.out{transform:translateY(64%);transition:transform 450ms var(--ease-out)}
+#softDrawer .face{position:absolute;left:0;right:0;top:46px;text-align:center;font:500 14px "Instrument Sans",sans-serif;color:var(--paper-mute);transition:opacity 200ms ease}
+html.js #softDrawer.out .face{opacity:0}
+.demo .status{font-size:14px;color:var(--paper-mute);min-height:3em}
+.demo .status b{display:block;color:var(--paper-ink);font-weight:600}
+.hinge{display:flex;gap:16px;align-items:center;margin-top:34px;padding-top:24px;border-top:1px solid var(--paper-line)}
+.hinge img{width:132px;aspect-ratio:3/2;object-fit:cover;border-radius:2px}
+.hinge p{font-size:15px;color:var(--paper-mute)}
+@media(max-width:860px){.soft{grid-template-columns:1fr}.soft > figure img{aspect-ratio:4/3}.demo{grid-template-columns:1fr}}
+
+/* OBRAS ENTREGUES (fotos reais) */
+.works-head{display:flex;justify-content:space-between;align-items:end;gap:20px 60px;flex-wrap:wrap}
+.works{columns:3 300px;column-gap:14px;margin-top:56px}
+.works figure{margin:0 0 14px;break-inside:avoid}
+.works button{all:unset;display:block;width:100%;cursor:zoom-in;border-radius:3px;overflow:hidden}
+.works button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.works img{width:100%;transition:transform 500ms var(--ease-out)}
+.works figcaption{display:flex;justify-content:space-between;gap:12px;padding-top:10px;font-size:14px}
+.works figcaption span{color:var(--mute)}
+
+/* AMBIENTES */
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px;margin-top:56px}
+.rooms img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:3px}
+.rooms h3{margin:18px 0 8px;font-size:24px;font-stretch:85%}
+.rooms p{color:var(--paper-mute);font-size:16px}
+@media(max-width:1000px){.rooms{grid-template-columns:1fr 1fr}}@media(max-width:620px){.rooms{grid-template-columns:1fr}}
+
+/* ACABAMENTOS */
+.finish{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:center}
+.swatches{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.swatches button{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 16px 0 8px;border-radius:2px;border:1px solid var(--line);background:none;color:var(--ink);font:500 15px "Instrument Sans",sans-serif;cursor:pointer;touch-action:manipulation;transition:transform 160ms var(--ease-out),border-color 200ms ease}
+.swatches button:active{transform:scale(.97)}
+.swatches i{width:30px;height:30px;border-radius:1px;background-size:cover;background-position:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15)}
+.swatches [aria-checked=true]{border-color:var(--ink)}
+.hw{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0;padding:0;list-style:none;font-size:14px;color:var(--mute)}
+.hw li{border:1px solid var(--line);padding:7px 12px}
+.module{justify-self:center;width:min(100%,400px)}
+.module .box{position:relative;aspect-ratio:3/5;padding:6px;background:#050404;border-radius:3px;perspective:2200px}
+.module .inside{position:absolute;inset:6px;overflow:hidden;border-radius:1px;margin:0}
+.module .inside img{width:100%;height:100%;object-fit:cover}
+.door{position:absolute;inset:6px;z-index:2;border:0;padding:0;cursor:pointer;touch-action:manipulation;background-color:#b0855a;background-size:cover;background-position:center;
+  transform-origin:left center;transition:transform 900ms var(--ease-drawer)}
+.door::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(255,255,255,.12),rgba(255,255,255,0) 45%,rgba(0,0,0,.12))}
+.door .handle{position:absolute;right:20px;top:50%;width:5px;height:24%;transform:translateY(-50%);border-radius:3px;background:linear-gradient(180deg,#e9733f,#b8461b)}
+.module.open .door{transform:rotateY(-100deg)}
+.module .caption{display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-size:14px;color:var(--mute)}
+@media(max-width:860px){.finish{grid-template-columns:1fr}}
+
+/* PROCESSO */
+.process{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,110px);align-items:start}
+.process figure{margin:0;position:sticky;top:110px}
+.process figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+.steps{list-style:none;margin:48px 0 0;padding:0;border-top:1px solid var(--paper-line)}
+.steps li{display:grid;grid-template-columns:8em minmax(0,1fr);gap:8px 32px;padding:24px 0;border-bottom:1px solid var(--paper-line)}
+.steps small{color:#b9441a;font-size:14px;padding-top:4px}
+.steps p{grid-column:2;color:var(--paper-mute);font-size:16px}
+@media(max-width:860px){.process{grid-template-columns:1fr}.process figure{position:static}.steps li{grid-template-columns:1fr}.steps p{grid-column:1}}
+
+/* SOBRE */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,110px)}
+.about .lead{color:var(--ink);font-size:20px;line-height:1.5;margin-top:24px;max-width:42ch}
+dl{margin:0;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--mute);font-size:15px}dd{margin:0}
+.arq{margin-top:clamp(72px,9vw,120px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:center}
+.arq img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:3px}
+.arq .lead{margin:18px 0 28px}
+@media(max-width:860px){.about,.arq{grid-template-columns:1fr}dl div{grid-template-columns:1fr;gap:2px}}
+
+/* FAQ */
+.faq{max-width:920px}
+.faq details{border-bottom:1px solid var(--paper-line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font-size:clamp(18px,1.8vw,22px);font-weight:500}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:4px;height:20px;border-radius:2px;background:var(--accent);transition:transform 250ms var(--ease-drawer)}
+.faq details[open] summary::after{transform:rotate(90deg)}
+.faq details p{color:var(--paper-mute);padding:0 0 26px;max-width:66ch}
+
+/* CONTATO */
+.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,110px)}
+.contact .lead{margin-top:22px}
+address{font-style:normal;display:grid;gap:20px;margin-top:40px}
+address b{display:block;font-size:13px;font-weight:500;color:var(--accent)}
+form{display:grid;gap:18px}
+label{display:grid;gap:8px;font-size:15px;color:var(--mute)}
+input,select,textarea{font:16px/1.4 "Instrument Sans",sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0;min-height:48px;transition:border-color 200ms ease}
+input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:var(--accent)}
+select option{background:var(--bg2)}
+fieldset{border:0;padding:0;margin:0}
+legend{font-size:15px;color:var(--mute);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);color:var(--ink);cursor:pointer;transition:border-color 200ms ease,background-color 200ms ease}
+.chips input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
+.chips label:has(input:checked){border-color:var(--accent);background:rgba(224,90,38,.16)}
+.chips label:has(input:focus-visible){outline:2px solid var(--accent);outline-offset:2px}
+#out{display:none;gap:10px;flex-wrap:wrap}#out.on{display:flex}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+footer{padding:40px 0;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:grid;gap:14px}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+
+/* LIGHTBOX: modal centrado, entra em 250ms, sai mais rápido (animate/recipes: modal) */
+dialog{border:0;padding:0;background:transparent;color:var(--ink);max-width:min(92vw,1000px);max-height:92svh;opacity:1;transform:none;
+  transition:opacity 200ms var(--ease-out),transform 200ms var(--ease-out),overlay 200ms allow-discrete,display 200ms allow-discrete}
+dialog:not([open]){opacity:0;transform:scale(.96)}
+dialog[open]{transition-duration:250ms}
+@starting-style{dialog[open]{opacity:0;transform:scale(.96)}}
+dialog::backdrop{background:rgba(10,8,7,.92);transition:opacity 250ms var(--ease-out),overlay 250ms allow-discrete,display 250ms allow-discrete}
+@starting-style{dialog[open]::backdrop{opacity:0}}
+dialog img{max-height:78svh;width:auto;margin:0 auto;border-radius:3px}
+dialog .bar{display:flex;align-items:center;gap:8px;padding-top:12px}
+dialog .bar p{margin-right:auto;font-size:15px}
+dialog .bar button{width:46px;height:46px;border:1px solid var(--line);background:none;color:var(--ink);font-size:18px;cursor:pointer;transition:transform 160ms var(--ease-out)}
+dialog .bar button:active{transform:scale(.97)}
+
+/* hover só com mouse de verdade */
+@media(hover:hover) and (pointer:fine){
+  .btn:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .btn.solid:hover{background:#ec6d3a;border-color:#ec6d3a;color:#160a04}
+  .light .btn:hover{background:var(--paper-ink);color:var(--paper)}
+  .nav nav a:hover{color:var(--ink)}
+  .inside-grid figure:hover img{transform:translateY(-6px) scale(1.02)}
+  .works button:hover img{transform:scale(1.03)}
+  .swatches button:hover{border-color:var(--mute)}
+  .module:not(.open) .door:hover{transform:rotateY(-8deg)}
+  #softDrawer:not(.out):hover{transform:translateY(3%)}
+  .chips label:hover{border-color:var(--mute)}
+  dialog .bar button:hover{border-color:var(--ink)}
+}
+
+/* menos movimento: portas e gaveta trocam de estado sem girar nem deslizar */
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero .label,.hero h1,.hero .lead,.hero .ctas{animation:fade 400ms ease backwards}
+  .door,#softDrawer,#softDrawer.out{transition:none}
+  .inside-grid img,.works img{transition:none}
+  dialog{transition:opacity 200ms ease}
+  dialog:not([open]){transform:none}
+}
+.module[data-mdf=freijo] .door{background-color:#b0855a;background-image:url(/portfolio/canan-moveis-abrir/img/stock/madeira-freijo.webp)}.module[data-mdf=nogueira] .door{background-color:#6e4b33;background-image:url(/portfolio/canan-moveis-abrir/img/stock/madeira-nogueira.webp)}.module[data-mdf=areia] .door{background-color:#d9cbb6}.module[data-mdf=branco] .door{background-color:#f3f2ee}.module[data-mdf=alecrim] .door{background-color:#8d9a86}.module[data-mdf=cinza] .door{background-color:#7a7b7c}
+.nav{flex-wrap:wrap;row-gap:10px}.aviso-conceito{flex-basis:100%;order:-1;margin:-4px 0 0;font-size:12px;color:var(--mute)}.aviso-conceito a{color:var(--accent);font-weight:600}
+</style>
+</head>
+<body>
+<header class="nav">
+<p class="aviso-conceito">Projeto conceito desenvolvido pela <a href="https://www.archlabs.com.br" rel="noopener">ARCH Labs</a>. Este não é o site oficial da Canan Móveis.</p>
+<a class="logo" href="#topo" aria-label="Canan Móveis, início">CANAN<i aria-hidden="true"></i></a>
+<nav aria-label="Principal"><a href="#por-dentro">Por dentro</a><a href="#obras">Obras</a><a href="#ambientes">Ambientes</a><a href="#acabamentos">Acabamentos</a><a href="#faq">Dúvidas</a></nav>
+<a class="btn solid" href="#contato">Orçamento</a>
+</header>
+
+<main id="topo">
+<section class="hero" aria-labelledby="t-hero">
+<div class="hero-bg"><img src="/portfolio/canan-moveis-abrir/img/stock/closet-led.webp" width="2000" height="1999" alt="Closet planejado com prateleiras e cabideiros iluminados por LED" fetchpriority="high"></div>
+<div class="hero-text">
+<div><span class="label">Canan Móveis · marcenaria em Palhoça/SC</span>
+<h1 id="t-hero">Móveis planejados que se abrem para a sua rotina.</h1></div>
+<div><p class="lead">Cozinhas, closets, dormitórios e salas sob medida na Grande Florianópolis. A gente desenha, fabrica e instala — e só entrega quando cada porta fecha no lugar.</p>
+<div class="ctas"><a class="btn solid" href="#contato"><span class="pull" aria-hidden="true"></span>Pedir orçamento</a><a class="btn" href="#obras">Ver obras</a></div></div>
+</div>
+</section>
+
+<section class="sec" aria-label="Por que escolher a Canan Móveis"><div class="wrap intro">
+<div><span class="label">O que faz um móvel durar</span>
+<p class="big">Um móvel planejado é julgado no que você toca todo dia: a porta que abre leve, a gaveta que fecha sozinha, o canto que finalmente coube tudo.</p>
+<ul class="facts">
+<li><b>Sob medida, de verdade</b><span>Cada módulo é feito para o seu espaço, sem vãos nem peça de catálogo forçada a caber.</span></li>
+<li><b>Ferragens Blum</b><span>Corrediças e dobradiças com amortecimento, nas portas e gavetas.</span></li>
+<li><b>Do projeto à instalação</b><span>Um só responsável do primeiro desenho até o último ajuste de porta.</span></li>
+<li><b>Parceria com arquitetos</b><span>Executamos projetos de interiores com fidelidade ao detalhe.</span></li>
+</ul></div>
+<figure><img src="/portfolio/canan-moveis-abrir/img/stock/hero-cozinha.webp" width="1600" height="2000" alt="Cozinha planejada escura com armários foscos e LED sob os armários superiores" loading="lazy"><figcaption class="note">Imagem ilustrativa</figcaption></figure>
+</div></section>
+
+<section class="sec" id="por-dentro" style="background:var(--bg2)" aria-labelledby="t-dentro"><div class="wrap">
+<span class="label">Por dentro</span>
+<h2 id="t-dentro">O que fica atrás da porta decide se o móvel funciona</h2>
+<p class="lead" style="margin-top:22px">Divisórias, gavetões e organizadores pensados para o que você guarda — e não o contrário.</p>
+<div class="inside-grid">
+<figure><div class="frame"><img src="/portfolio/canan-moveis-abrir/img/stock/gaveta-talheres.webp" width="1200" height="800" alt="Gaveta com organizador de talheres em madeira" loading="lazy"></div><figcaption><b>Talheres</b><span>Cada peça no seu lugar, à mão.</span></figcaption></figure>
+<figure><div class="frame"><img src="/portfolio/canan-moveis-abrir/img/stock/gaveta-loucas.webp" width="1200" height="800" alt="Gavetão com divisórias para pratos e copos" loading="lazy"></div><figcaption><b>Louças</b><span>Gavetões fundos no lugar de prateleiras altas.</span></figcaption></figure>
+<figure><div class="frame"><img src="/portfolio/canan-moveis-abrir/img/stock/gaveta-aberta.webp" width="1400" height="933" alt="Gaveta de cozinha aberta com organizadores" loading="lazy"></div><figcaption><b>Panelas</b><span>Tudo visível de cima, sem tirar nada da frente.</span></figcaption></figure>
+<figure><div class="frame"><img src="/portfolio/canan-moveis-abrir/img/stock/gaveta-prato.webp" width="1200" height="800" alt="Prato em gaveta com suportes laterais" loading="lazy"></div><figcaption><b>Peças especiais</b><span>Suportes para o que não pode arranhar.</span></figcaption></figure>
+</div>
+<p class="note">Imagens ilustrativas</p>
+</div></section>
+
+<section class="sec light" aria-labelledby="t-soft"><div class="wrap soft">
+<figure><img src="/portfolio/canan-moveis-abrir/img/stock/mao-gaveta.webp" width="1400" height="2100" alt="Mão abrindo a gaveta de uma cozinha branca" loading="lazy"><figcaption class="note">Imagem ilustrativa</figcaption></figure>
+<div>
+<span class="label">Ferragens</span>
+<h2 id="t-soft">Abre leve. Fecha devagar, sozinha.</h2>
+<p class="lead">Usamos corrediças e dobradiças Blum com amortecimento: a gaveta pode ser empurrada sem cuidado que ela segura o fim do curso e fecha em silêncio. Experimente.</p>
+<div class="demo">
+<div class="unit">
+<div class="contents"><img src="/portfolio/canan-moveis-abrir/img/stock/gaveta-aberta.webp" width="1400" height="933" alt="" loading="lazy"></div>
+<button type="button" id="softDrawer" aria-label="Abrir a gaveta de demonstração; ela fecha sozinha"><span class="grip" aria-hidden="true"></span><span class="face" aria-hidden="true">Toque para abrir</span></button>
+</div>
+<p class="status" id="softStatus" aria-live="polite"><b>Toque na gaveta.</b>Ela abre e, dois segundos depois, fecha sozinha — rápido no começo, devagar no fim.</p>
+</div>
+<div class="hinge"><img src="/portfolio/canan-moveis-abrir/img/stock/dobradica.webp" width="1000" height="666" alt="Dobradiça de caneco com amortecimento em porta de armário" loading="lazy"><p>Dobradiças e corrediças com amortecimento são o que separa um móvel que dura anos de um que range em meses.</p></div>
+</div>
+</div></section>
+
+<section class="sec" id="obras" aria-labelledby="t-proj"><div class="wrap">
+<div class="works-head">
+<div><span class="label">Fotos reais de obras da Canan</span><h2 id="t-proj">Projetos entregues na Grande Florianópolis</h2></div>
+<p class="lead">Treze ambientes publicados no <a href="https://www.instagram.com/cananmoveis.exemplo/" rel="noopener">Instagram @cananmoveis.exemplo</a>. Toque numa foto para ampliar.</p>
+</div>
+<div class="works" id="works">
+<figure><button type="button" aria-label="Ampliar: Cozinha com ilha em amadeirado claro"><img src="/portfolio/canan-moveis-abrir/img/cozinha-ilha-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/cozinha-ilha.webp" data-cat="Cozinhas" width="560" height="700" alt="Cozinha com ilha em amadeirado claro" loading="lazy"></button><figcaption><b>Cozinha com ilha em amadeirado claro</b><span>Cozinhas</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Dormitório com portas em palhinha"><img src="/portfolio/canan-moveis-abrir/img/quarto-palhinha-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/quarto-palhinha.webp" data-cat="Dormitórios" width="560" height="700" alt="Dormitório com portas em palhinha" loading="lazy"></button><figcaption><b>Dormitório com portas em palhinha</b><span>Dormitórios</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Cozinha integrada com ilha e mesa"><img src="/portfolio/canan-moveis-abrir/img/cozinha-ilha-escura-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/cozinha-ilha-escura.webp" data-cat="Cozinhas" width="700" height="644" alt="Cozinha integrada com ilha e mesa" loading="lazy"></button><figcaption><b>Cozinha integrada com ilha e mesa</b><span>Cozinhas</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Cristaleira com vidro e iluminação"><img src="/portfolio/canan-moveis-abrir/img/cristaleira-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/cristaleira.webp" data-cat="Salas" width="560" height="700" alt="Cristaleira com vidro e iluminação" loading="lazy"></button><figcaption><b>Cristaleira com vidro e iluminação</b><span>Salas</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Roupeiro com portas de espelho bronze"><img src="/portfolio/canan-moveis-abrir/img/closet-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/closet.webp" data-cat="Dormitórios" width="560" height="700" alt="Roupeiro com portas de espelho bronze" loading="lazy"></button><figcaption><b>Roupeiro com portas de espelho bronze</b><span>Dormitórios</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Painel ripado na escada"><img src="/portfolio/canan-moveis-abrir/img/escada-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/escada.webp" data-cat="Salas" width="560" height="700" alt="Painel ripado na escada" loading="lazy"></button><figcaption><b>Painel ripado na escada</b><span>Salas</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Cozinha em madeira com nicho"><img src="/portfolio/canan-moveis-abrir/img/cozinha-madeira-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/cozinha-madeira.webp" data-cat="Cozinhas" width="560" height="700" alt="Cozinha em madeira com nicho" loading="lazy"></button><figcaption><b>Cozinha em madeira com nicho</b><span>Cozinhas</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Cabeceira estofada com painel iluminado"><img src="/portfolio/canan-moveis-abrir/img/cabeceira-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/cabeceira.webp" data-cat="Dormitórios" width="394" height="700" alt="Cabeceira estofada com painel iluminado" loading="lazy"></button><figcaption><b>Cabeceira estofada com painel iluminado</b><span>Dormitórios</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Living integrado com painel em madeira"><img src="/portfolio/canan-moveis-abrir/img/living-cozinha-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/living-cozinha.webp" data-cat="Salas" width="560" height="700" alt="Living integrado com painel em madeira" loading="lazy"></button><figcaption><b>Living integrado com painel em madeira</b><span>Salas</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Cômoda com frentes trabalhadas"><img src="/portfolio/canan-moveis-abrir/img/comoda-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/comoda.webp" data-cat="Peças especiais" width="560" height="700" alt="Cômoda com frentes trabalhadas" loading="lazy"></button><figcaption><b>Cômoda com frentes trabalhadas</b><span>Peças especiais</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Painel de TV com cristaleira"><img src="/portfolio/canan-moveis-abrir/img/painel-marmore-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/painel-marmore.webp" data-cat="Salas" width="700" height="527" alt="Painel de TV com cristaleira" loading="lazy"></button><figcaption><b>Painel de TV com cristaleira</b><span>Salas</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Nicho em arco iluminado"><img src="/portfolio/canan-moveis-abrir/img/armario-arco-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/armario-arco.webp" data-cat="Peças especiais" width="560" height="700" alt="Nicho em arco iluminado" loading="lazy"></button><figcaption><b>Nicho em arco iluminado</b><span>Peças especiais</span></figcaption></figure>
+<figure><button type="button" aria-label="Ampliar: Home office com vista"><img src="/portfolio/canan-moveis-abrir/img/escritorio-sm.webp" data-full="/portfolio/canan-moveis-abrir/img/escritorio.webp" data-cat="Escritório" width="394" height="700" alt="Home office com vista" loading="lazy"></button><figcaption><b>Home office com vista</b><span>Escritório</span></figcaption></figure>
+</div>
+</div></section>
+
+<section class="sec light" id="ambientes" aria-labelledby="t-amb"><div class="wrap">
+<span class="label">O que fazemos</span>
+<h2 id="t-amb">Móveis planejados para cada ambiente</h2>
+<div class="rooms">
+<article><img src="/portfolio/canan-moveis-abrir/img/cozinha-madeira-sm.webp" width="560" height="700" alt="Cozinhas planejadas — projeto Canan Móveis" loading="lazy"><h3>Cozinhas planejadas</h3><p>Cozinhas com ilha ou bancada, torre quente para forno e micro-ondas, despensa e gavetões com fechamento suave. Projetamos a circulação entre pia, fogão e geladeira e aproveitamos até o canto e o espaço sobre a geladeira.</p></article>
+<article><img src="/portfolio/canan-moveis-abrir/img/cabeceira-sm.webp" width="394" height="700" alt="Dormitórios e cabeceiras — projeto Canan Móveis" loading="lazy"><h3>Dormitórios e cabeceiras</h3><p>Cabeceiras estofadas ou ripadas, painéis com iluminação embutida, criados-mudos e guarda-roupas para quartos de casal, solteiro e infantis, inclusive em apartamentos compactos.</p></article>
+<article><img src="/portfolio/canan-moveis-abrir/img/closet-sm.webp" width="560" height="700" alt="Closets e roupeiros — projeto Canan Móveis" loading="lazy"><h3>Closets e roupeiros</h3><p>Closets e roupeiros com portas de correr ou de abrir, espelhos, gaveteiros, sapateiras e LED. Cada divisão é pensada para o que você realmente guarda.</p></article>
+<article><img src="/portfolio/canan-moveis-abrir/img/painel-marmore-sm.webp" width="700" height="527" alt="Salas e painéis de TV — projeto Canan Móveis" loading="lazy"><h3>Salas e painéis de TV</h3><p>Painéis de TV, home theaters, estantes, cristaleiras e painéis ripados para salas de estar, jantar e escadas, com nichos e iluminação integrados.</p></article>
+<article><img src="/portfolio/canan-moveis-abrir/img/escritorio-sm.webp" width="394" height="700" alt="Home office — projeto Canan Móveis" loading="lazy"><h3>Home office</h3><p>Escritórios com bancada na altura certa, armários, estantes e passagem de fiação escondida, para trabalhar em casa com tudo no lugar.</p></article>
+<article><img src="/portfolio/canan-moveis-abrir/img/comoda-sm.webp" width="560" height="700" alt="Peças especiais — projeto Canan Móveis" loading="lazy"><h3>Peças especiais</h3><p>Cômodas com frentes trabalhadas, cristaleiras, nichos em arco, aparadores e peças de desenho próprio, feitas para um ponto específico da casa.</p></article>
+</div>
+</div></section>
+
+<section class="sec" id="acabamentos" aria-labelledby="t-mat"><div class="wrap finish">
+<div>
+<span class="label">Experimente</span>
+<h2 id="t-mat">Materiais e ferragens</h2>
+<p class="lead" style="margin-top:22px">Trabalhamos com padrões de MDF das principais linhas do mercado, de amadeirados quentes a tons neutros. Escolha um acabamento e toque na porta para ver o que tem dentro.</p>
+<div class="swatches" role="radiogroup" aria-label="Padrões de MDF" id="swatches">
+<button type="button" role="radio" aria-checked="true" data-mdf="freijo" data-name="Freijó"><i style="background-color:#b0855a;background-image:url(/portfolio/canan-moveis-abrir/img/stock/madeira-freijo.webp)"></i>Freijó</button>
+<button type="button" role="radio" aria-checked="false" data-mdf="nogueira" data-name="Nogueira"><i style="background-color:#6e4b33;background-image:url(/portfolio/canan-moveis-abrir/img/stock/madeira-nogueira.webp)"></i>Nogueira</button>
+<button type="button" role="radio" aria-checked="false" data-mdf="areia" data-name="Areia"><i style="background-color:#d9cbb6"></i>Areia</button>
+<button type="button" role="radio" aria-checked="false" data-mdf="branco" data-name="Branco Diamante"><i style="background-color:#f3f2ee"></i>Branco Diamante</button>
+<button type="button" role="radio" aria-checked="false" data-mdf="alecrim" data-name="Alecrim"><i style="background-color:#8d9a86"></i>Alecrim</button>
+<button type="button" role="radio" aria-checked="false" data-mdf="cinza" data-name="Cinza"><i style="background-color:#7a7b7c"></i>Cinza</button>
+</div>
+<ul class="hw"><li>Ferragens Blum</li><li>Puxadores Zen Design</li><li>Iluminação em LED embutida</li></ul>
+</div>
+<div class="module" id="module" data-mdf="freijo">
+<div class="box">
+<figure class="inside"><img src="/portfolio/canan-moveis-abrir/img/stock/closet-claro.webp" width="1600" height="1200" alt="Interior de roupeiro planejado com cabideiros, nichos e penteadeira" loading="lazy"></figure>
+<button class="door" type="button" data-hinge="left" aria-expanded="false" aria-label="Abrir a porta de amostra" id="moduleDoor"><span class="handle" aria-hidden="true"></span></button>
+</div>
+<p class="caption"><span id="chosen" aria-live="polite">Porta em Freijó</span><span>Texturas e interior ilustrativos</span></p>
+</div>
+</div></section>
+
+<section class="sec light" id="processo" aria-labelledby="t-proc"><div class="wrap process">
+<figure><img src="/portfolio/canan-moveis-abrir/img/stock/marcenaria.webp" width="1400" height="933" alt="Bancadas de marcenaria com ferramentas e peças de madeira" loading="lazy"><figcaption class="note">Imagem ilustrativa</figcaption></figure>
+<div><span class="label">Como trabalhamos</span>
+<h2 id="t-proc">Como fazemos seus móveis planejados</h2>
+<ol class="steps">
+<li><small>Conversa</small><h3>Briefing</h3><p>Entendemos sua rotina, o que precisa guardar e o estilo que você quer. Planta ou projeto de arquiteto são bem-vindos.</p></li>
+<li><small>No local</small><h3>Medição</h3><p>Medimos o ambiente com precisão: prumo, esquadro, pontos de elétrica e hidráulica.</p></li>
+<li><small>Aprovação</small><h3>Projeto</h3><p>Você vê o ambiente desenhado, escolhe padrões de MDF, puxadores e ferragens, e aprova antes de começarmos.</p></li>
+<li><small>Marcenaria</small><h3>Fabricação</h3><p>Corte, fitamento e montagem das peças com o acabamento definido no projeto.</p></li>
+<li><small>Entrega</small><h3>Instalação</h3><p>Montagem no local, regulagem de portas e gavetas e limpeza ao final.</p></li>
+</ol></div>
+</div></section>
+
+<section class="sec" id="sobre" aria-labelledby="t-sobre"><div class="wrap">
+<div class="about">
+<div><span class="label">Quem somos</span><h2 id="t-sobre">Sobre a Canan Móveis</h2>
+<p class="lead">A Canan Móveis é uma marcenaria de móveis planejados localizada em Palhoça, Santa Catarina. Projeta, fabrica e instala móveis sob medida para residências da Grande Florianópolis — cozinhas, dormitórios, closets, salas, home offices e peças especiais — e executa projetos de arquitetos e designers de interiores.</p></div>
+<dl>
+<div><dt>Atividade</dt><dd>Marcenaria de móveis planejados sob medida</dd></div>
+<div><dt>Endereço</dt><dd>Rua das Araucárias, 100 — Centro, Palhoça/SC, 88130-000</dd></div>
+<div><dt>Área atendida</dt><dd>Palhoça, São José, Florianópolis, Biguaçu e Santo Amaro da Imperatriz</dd></div>
+<div><dt>Especialidades</dt><dd>Cozinhas, dormitórios, closets, salas e painéis de TV, home office, peças especiais</dd></div>
+<div><dt>Ferragens</dt><dd>Blum, com amortecimento; puxadores Zen Design</dd></div>
+<div><dt>Contato</dt><dd>WhatsApp (48) 99000-0000 · Instagram @cananmoveis.exemplo</dd></div>
+</dl>
+</div>
+<div class="arq">
+<img src="/portfolio/canan-moveis-abrir/img/cristaleira.webp" width="1120" height="1400" alt="Cristaleira planejada pela Canan com portas de vidro e prateleiras iluminadas" loading="lazy">
+<div><h3 style="font-size:clamp(28px,3vw,42px);font-stretch:80%;letter-spacing:-.02em">Arquiteto ou designer de interiores?</h3>
+<p class="lead">Executamos o seu projeto respeitando paginação, frisos, iluminação e ferragens especificadas. Prazos combinados por escrito e contato direto com quem fabrica.</p>
+<a class="btn" href="https://wa.me/5548990000000?text=Ol%C3%A1%2C%20sou%20arquiteto(a)%20e%20gostaria%20de%20or%C3%A7ar%20um%20projeto." rel="noopener">Enviar projeto para orçar</a></div>
+</div>
+</div></section>
+
+<section class="sec light" id="faq" aria-labelledby="t-faq"><div class="wrap faq">
+<span class="label">Dúvidas</span>
+<h2 id="t-faq" style="margin-bottom:34px">Perguntas frequentes sobre móveis planejados</h2>
+<details><summary>O que são móveis planejados e qual a diferença para modulados?</summary><p>Móveis planejados são desenhados e fabricados na medida exata do ambiente, com o acabamento e as ferragens que você escolher. Modulados vêm em tamanhos fixos de catálogo e precisam ser adaptados ao espaço, deixando vãos e sobras.</p></details>
+<details><summary>Quanto custa um móvel planejado?</summary><p>O valor depende do tamanho do ambiente, do padrão de MDF, das ferragens, dos puxadores e de itens como vidro, espelho e iluminação. Por isso a Canan Móveis envia uma proposta detalhada por ambiente depois de entender o projeto.</p></details>
+<details><summary>Quais cidades a Canan Móveis atende?</summary><p>A Canan Móveis fica em Palhoça e atende a Grande Florianópolis: Palhoça, São José, Florianópolis, Biguaçu e Santo Amaro da Imperatriz. Para outras cidades, consulte pelo WhatsApp.</p></details>
+<details><summary>Vocês executam projeto de arquiteto?</summary><p>Sim. Executamos projetos de arquitetos e designers de interiores respeitando frisos, paginação, iluminação e ferragens especificadas, e também desenvolvemos o projeto do zero com você.</p></details>
+<details><summary>Quais materiais e ferragens vocês usam?</summary><p>Trabalhamos com padrões de MDF amadeirados e neutros, como Freijó, Nogueira, Areia, Branco Diamante, Alecrim e Cinza, ferragens Blum com amortecimento, puxadores Zen Design e iluminação em LED embutida.</p></details>
+<details><summary>Posso planejar os móveis com o imóvel ainda na planta?</summary><p>Sim. O projeto pode começar pela planta do imóvel, e a medição final é feita no local antes da fabricação, para que cada peça encaixe na medida real.</p></details>
+<details><summary>Quanto tempo leva para ficar pronto?</summary><p>Depende do tamanho do projeto e dos materiais escolhidos. O prazo de fabricação e instalação é informado na proposta e confirmado na aprovação do projeto.</p></details>
+<details><summary>Como peço um orçamento?</summary><p>Chame no WhatsApp (48) 99000-0000 ou preencha o formulário desta página com os ambientes, a cidade e a fase do imóvel. Se tiver planta, medidas ou fotos do espaço, envie junto.</p></details>
+</div></section>
+
+<section class="sec contact" id="contato" aria-labelledby="t-cont"><div class="wrap contact-grid">
+<div><span class="label">Orçamento</span><h2 id="t-cont">Peça seu orçamento de móveis planejados</h2>
+<p class="lead">Conte o que você precisa. A mensagem abre pronta no WhatsApp, e você só toca em enviar.</p>
+<address>
+<p><b>WhatsApp</b><a href="https://wa.me/5548990000000" rel="noopener">(48) 99000-0000</a></p>
+<p><b>Endereço</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+das+Arauc%C3%A1rias+100+Palho%C3%A7a+SC" rel="noopener">Rua das Araucárias, 100 — Centro, Palhoça/SC, 88130-000</a></p>
+<p><b>Instagram</b><a href="https://www.instagram.com/cananmoveis.exemplo/" rel="noopener">@cananmoveis.exemplo</a></p>
+</address></div>
+<form id="f" novalidate>
+<label>Seu nome<input id="nome" name="nome" autocomplete="name" required></label>
+<fieldset><legend>Ambientes</legend><div class="chips" id="chips">
+<label><input type="checkbox" value="Cozinha">Cozinha</label><label><input type="checkbox" value="Dormitório">Dormitório</label><label><input type="checkbox" value="Closet">Closet</label><label><input type="checkbox" value="Sala / painel">Sala / painel</label><label><input type="checkbox" value="Banheiro">Banheiro</label><label><input type="checkbox" value="Escritório">Escritório</label><label><input type="checkbox" value="Área de serviço">Área de serviço</label>
+</div></fieldset>
+<label>Cidade e bairro<input id="cidade" name="cidade" autocomplete="address-level2" placeholder="Ex.: Palhoça, Pedra Branca"></label>
+<label>Em que fase está o imóvel?<select id="fase"><option>Na planta</option><option>Em obra</option><option>Pronto para receber os móveis</option><option>Reforma de imóvel habitado</option></select></label>
+<label>Detalhes (opcional)<textarea id="msg" rows="3" placeholder="Medidas, se já tem projeto de arquiteto, prazo desejado…"></textarea></label>
+<div class="ctas" style="margin-top:6px"><button class="btn solid" type="submit">Montar mensagem</button></div>
+<div id="out" aria-live="polite"><a class="btn solid" id="go" rel="noopener" href="https://wa.me/5548990000000">Abrir no WhatsApp</a><button class="btn" type="button" id="copy">Copiar texto</button></div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div class="row"><span>Canan Móveis — móveis planejados · Palhoça/SC · (48) 99000-0000</span><span>© 2026 · Desenvolvido por <a href="https://archlabs.com.br" rel="noopener">ARCH Labs</a></span></div>
+<p>Versão de demonstração. Dados de contato fictícios. As fotos marcadas como ilustrativas e as texturas de madeira são do <a href="https://unsplash.com" rel="noopener">Unsplash</a>. As fotos da seção de obras são de projetos reais da Canan.</p>
+</div></footer>
+
+<dialog id="lb" aria-label="Foto da obra"><img id="lbImg" alt=""><div class="bar"><p id="lbCap"></p><button id="prev" aria-label="Foto anterior">←</button><button id="next" aria-label="Próxima foto">→</button><button id="close" aria-label="Fechar">×</button></div></dialog>
+
+<script>
+{
+
+// ── Gaveta de demonstração: abre no toque e fecha sozinha, com a curva de gaveta.
+const softDrawer = document.getElementById('softDrawer');
+const softStatus = document.getElementById('softStatus');
+const say = (title, text) => { softStatus.innerHTML = `<b>${title}</b>${text}`; };
+let closeTimer;
+softDrawer.addEventListener('click', () => {
+  clearTimeout(closeTimer);
+  const opening = !softDrawer.classList.contains('out');
+  softDrawer.classList.toggle('out', opening);
+  if (!opening) return say('Fechando…', 'Rápido no começo, devagar no fim.');
+  say('Aberta.', 'Repare no fechamento: ela vai voltar sozinha.');
+  closeTimer = setTimeout(() => {
+    softDrawer.classList.remove('out');
+    say('Fechando…', 'Rápido no começo, devagar no fim.');
+  }, 2000);
+});
+
+// ── Acabamentos: troca a frente da porta de amostra e abre no toque.
+const swatches = document.getElementById('swatches');
+const moduleBox = document.getElementById('module');
+const moduleDoor = document.getElementById('moduleDoor');
+const chosen = document.getElementById('chosen');
+const pick = button => {
+  for (const b of swatches.children) b.setAttribute('aria-checked', b === button);
+  moduleBox.dataset.mdf = button.dataset.mdf;
+  chosen.textContent = `Porta em ${button.dataset.name}`;
+};
+swatches.addEventListener('click', e => { const b = e.target.closest('button'); if (b) pick(b); });
+swatches.addEventListener('keydown', e => {
+  if (!['ArrowRight', 'ArrowLeft'].includes(e.key)) return;
+  const list = [...swatches.children];
+  const next = list[(list.indexOf(document.activeElement) + (e.key === 'ArrowRight' ? 1 : -1) + list.length) % list.length];
+  next.focus(); pick(next);
+});
+moduleDoor.addEventListener('click', () => {
+  const open = moduleBox.classList.toggle('open');
+  moduleDoor.setAttribute('aria-expanded', open);
+  moduleDoor.setAttribute('aria-label', open ? 'Fechar a porta de amostra' : 'Abrir a porta de amostra');
+});
+
+// ── Obras: ampliar foto.
+const works = document.getElementById('works');
+const cards = [...works.querySelectorAll('figure')];
+const lb = document.getElementById('lb');
+const lbImg = document.getElementById('lbImg');
+const lbCap = document.getElementById('lbCap');
+let current = 0;
+const show = i => {
+  current = (i + cards.length) % cards.length;
+  const img = cards[current].querySelector('img');
+  lbImg.src = img.dataset.full;
+  lbImg.alt = img.alt;
+  lbCap.textContent = cards[current].querySelector('figcaption b').textContent;
+};
+works.addEventListener('click', e => {
+  const card = e.target.closest('figure');
+  if (!card) return;
+  show(cards.indexOf(card));
+  lb.showModal();
+});
+document.getElementById('prev').onclick = () => show(current - 1);
+document.getElementById('next').onclick = () => show(current + 1);
+document.getElementById('close').onclick = () => lb.close();
+lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+document.addEventListener('keydown', e => {
+  if (!lb.open) return;
+  if (e.key === 'ArrowLeft') show(current - 1);
+  if (e.key === 'ArrowRight') show(current + 1);
+});
+
+// ── Formulário: monta a mensagem e abre no WhatsApp.
+const form = document.getElementById('f');
+const go = document.getElementById('go');
+let message = '';
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  const value = id => document.getElementById(id).value.trim();
+  if (!value('nome')) { document.getElementById('nome').focus(); return; }
+  const ambientes = [...form.querySelectorAll('#chips input:checked')].map(i => i.value);
+  message = [
+    `Olá, Canan Móveis! Sou ${value('nome')}.`,
+    `Quero orçamento de: ${ambientes.length ? ambientes.join(', ') : 'a definir'}.`,
+    `Local: ${value('cidade') || '—'}`,
+    `Imóvel: ${value('fase')}`,
+    value('msg') && `Detalhes: ${value('msg')}`
+  ].filter(Boolean).join('\n');
+  go.href = `https://wa.me/5548990000000?text=${encodeURIComponent(message)}`;
+  document.getElementById('out').classList.add('on');
+  go.focus();
+});
+document.getElementById('copy').onclick = async e => {
+  try { await navigator.clipboard.writeText(message); e.target.textContent = 'Copiado'; }
+  catch { e.target.textContent = 'Copie manualmente'; }
+};
+}
+</script>
+</body>
+</html>

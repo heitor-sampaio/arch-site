@@ -1,0 +1,62 @@
+{
+  "hero-cozinha": {
+    "id": "photo-1663811396777-05505d999151",
+    "link": "https://unsplash.com/photos/Az9uF9Q85qc/download?force=true",
+    "alt": "uma cozinha com pia e armários"
+  },
+  "closet-led": {
+    "id": "photo-1708397016786-8916880649b8",
+    "link": "https://unsplash.com/photos/qlAWpiUiFyc/download?force=true",
+    "alt": "um passeio - em armário com prateleiras, gavetas e uma mala"
+  },
+  "closet-claro": {
+    "id": "photo-1672137233327-37b0c1049e77",
+    "link": "https://unsplash.com/photos/SseNV6Ycb1c/download?force=true",
+    "alt": "um passeio no armário com um espelho e um banquinho"
+  },
+  "mao-gaveta": {
+    "id": "photo-1772475385442-9e2c59cab288",
+    "link": "https://unsplash.com/photos/1jBY2qf7-MM/download?force=true",
+    "alt": "Uma pessoa abre uma gaveta moderna de cozinha"
+  },
+  "gaveta-talheres": {
+    "id": "photo-1678097337340-ec9c74ebf147",
+    "link": "https://unsplash.com/photos/wT9AAp8RCjA/download?force=true",
+    "alt": "uma gaveta com utensílios e colheres nela"
+  },
+  "gaveta-loucas": {
+    "id": "photo-1676907229752-ac14b0152b92",
+    "link": "https://unsplash.com/photos/2RKhuWvrpIc/download?force=true",
+    "alt": "uma gaveta com pratos e xícaras dentro dela"
+  },
+  "gaveta-aberta": {
+    "id": "photo-1676907228185-6869277a9f8f",
+    "link": "https://unsplash.com/photos/BngKr53ZvR4/download?force=true",
+    "alt": "uma gaveta aberta em uma cozinha cheia de pratos"
+  },
+  "gaveta-prato": {
+    "id": "photo-1676907211346-0f3b752da7b0",
+    "link": "https://unsplash.com/photos/dxn646YXyuY/download?force=true",
+    "alt": "um close up de um prato em uma gaveta"
+  },
+  "dobradica": {
+    "id": "photo-1668893973066-95b14ce86e71",
+    "link": "https://unsplash.com/photos/Oy02tIb9Pp8/download?force=true",
+    "alt": "uma porta com uma porta de vidro"
+  },
+  "madeira-freijo": {
+    "id": "photo-1619976553860-b7ffbe9a093b",
+    "link": "https://unsplash.com/photos/E7DsoC0mcpw/download?force=true",
+    "alt": "tecido listrado marrom e preto"
+  },
+  "madeira-nogueira": {
+    "id": "photo-1736506159776-22ca388780fa",
+    "link": "https://unsplash.com/photos/AD8nr59mr5c/download?force=true",
+    "alt": "Textura de veio marrom escuro da madeira"
+  },
+  "marcenaria": {
+    "id": "photo-1590880795696-20c7dfadacde",
+    "link": "https://unsplash.com/photos/v13x0qU4afA/download?force=true",
+    "alt": "mesa de madeira marrom com papéis de impressora brancos"
+  }
+}
