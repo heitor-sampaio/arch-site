@@ -263,52 +263,47 @@ h2 { font: 400 clamp(40px, 6vw, 92px)/0.95 var(--serif); letter-spacing: -0.02em
 .clash-note p:last-child { color: var(--muted); }
 .chapter.is-active .clash-note { opacity: 1; transform: none; transition-delay: 1900ms; }
 
-/* ---------- cutaway: drag to wipe from the front view to the cut ---------- */
-@property --cut { syntax: "<percentage>"; inherits: true; initial-value: 55%; }
+/* ---------- cutaway: a blade slices the isometric model live (assets/cut.js) ---------- */
 .cutaway { padding: 0 var(--gutter) clamp(96px, 12vw, 180px); }
-.viewer { position: relative; overflow: hidden; max-width: min(100%, calc((100svh - 160px) * 1.66)); margin: 0 auto; border: 1px solid var(--line); border-radius: 6px; background: #FBFAF6; }
-.viewer:has(.viewer-range:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
-.viewer-layer .section-svg { display: block; width: 100%; height: auto; }
-.viewer-front { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--cut)); background: #FBFAF6; }
-.viewer-handle { position: absolute; top: 0; bottom: 0; left: var(--cut); width: 2px; margin-left: -1px; background: var(--accent); pointer-events: none; }
-.viewer-handle::after {
-  content: "‹ ›"; position: absolute; top: 50%; left: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px;
-  display: grid; place-items: center; border-radius: 50%; background: var(--paper); box-shadow: 0 0 0 2px var(--accent);
-  font: 600 15px/1 var(--sans); color: var(--accent); letter-spacing: 0.1em;
+.cut-layout { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 0.6fr); gap: clamp(24px, 4vw, 64px); align-items: center; }
+.cut-model { width: 100%; height: auto; max-height: 78svh; overflow: visible; }
+.cut-side { display: grid; gap: 28px; }
+.cut-intro { color: var(--muted); }
+.cut-legend { display: grid; gap: 10px; font-size: 15px; }
+.cut-legend li { display: flex; align-items: center; gap: 10px; }
+.cut-legend i { width: 14px; height: 14px; border-radius: 2px; }
+.k-cut { background: var(--ink); }
+.k-water { background: var(--blue); }
+.k-power { background: var(--amber); }
+.k-wood { background: var(--wood); }
+.cut-control { display: grid; gap: 6px; }
+.cut-scale { display: flex; justify-content: space-between; font: 500 11px/1.4 var(--mono); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.cut-range { -webkit-appearance: none; appearance: none; height: 44px; padding: 0; border: 0; background: transparent; cursor: ew-resize; }
+.cut-range::-webkit-slider-runnable-track { height: 2px; background: var(--ink); }
+.cut-range::-moz-range-track { height: 2px; background: var(--ink); }
+.cut-range::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 28px; height: 28px; margin-top: -13px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 0 4px var(--paper); transition: transform 160ms var(--ease-out);
 }
-.viewer-range { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; }
-.viewer-tag { position: absolute; top: 14px; padding: 4px 8px; background: rgba(251, 250, 246, 0.9); border-radius: 3px; pointer-events: none; }
-.tag-cut { left: 14px; }
-.tag-front { right: 14px; }
-@keyframes nudge { 0% { --cut: 55%; } 45% { --cut: 34%; } 100% { --cut: 55%; } }
-/* A one-time hint that the drawing can be dragged; it must not hold its end state, or it would fight the slider. */
-.viewer.nudge { animation-name: nudge; animation-duration: 1500ms; animation-delay: 300ms; animation-timing-function: var(--ease-in-out); }
-.section-svg .ground-fill { fill: #E7E2D6; }
-.section-svg .ground-line { fill: none; stroke: var(--ink); stroke-width: 2; }
-.section-svg .wall { fill: #ECE7DC; stroke: var(--ink); stroke-width: 1.5; }
-.section-svg .slab-edge { fill: #D6D1C5; stroke: var(--ink); stroke-width: 1.2; }
-.section-svg .glass { fill: #C9D6DE; stroke: var(--ink); stroke-width: 1.2; }
-.section-svg .soil { fill: url(#hatch-soil); }
-.section-svg .hatch-line { stroke: #B3AA97; stroke-width: 1; }
-.section-svg .hatch-bg { fill: #D9D4C8; }
-.section-svg .hatch-dot { fill: #6D6A63; }
-.section-svg .footing, .section-svg .slab, .section-svg .beam, .section-svg .column { fill: url(#hatch-concrete); stroke: var(--ink); stroke-width: 1.5; }
-.section-svg .wall-cut { fill: var(--ink); }
-.section-svg .room { fill: #F4EFE6; }
-.section-svg .tank { fill: #C3D5F7; stroke: var(--blue); stroke-width: 1.5; }
-.section-svg .furniture { fill: #DDB98C; }
-.section-svg .pipe { fill: none; stroke: var(--blue); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
-.section-svg .drain { fill: none; stroke: var(--blue); stroke-width: 2; stroke-dasharray: 6 5; }
-.section-svg .wire { fill: none; stroke: var(--amber); stroke-width: 2; stroke-dasharray: 2 4; }
-.section-svg .person circle, .section-svg .person-body { fill: var(--ink); }
-.section-svg .note { fill: var(--accent); }
-.section-svg .note-n { fill: #FFF; font: 600 12px/1 var(--sans); text-anchor: middle; }
-.section-notes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 32px; max-width: min(100%, calc((100svh - 160px) * 1.66)); margin: 24px auto 0; font-size: 15px; color: var(--muted); }
-.section-note { display: flex; gap: 10px; align-items: baseline; }
-.section-note span {
-  flex: none; display: grid; place-items: center; width: 22px; height: 22px; border-radius: 50%;
-  background: var(--accent); color: #FFF; font: 600 12px/1 var(--sans); transform: translateY(-1px);
-}
+.cut-range::-moz-range-thumb { width: 28px; height: 28px; border: 0; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--paper); }
+.cut-range:active::-webkit-slider-thumb { transform: scale(0.97); }
+.cut-range:focus-visible { outline: none; }
+.cut-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px var(--paper), 0 0 0 6px var(--accent); }
+.cut-range:focus-visible::-moz-range-thumb { box-shadow: 0 0 0 4px var(--paper), 0 0 0 6px var(--accent); }
+.model .wall-solid, .model .struct-solid { stroke: var(--ink); stroke-opacity: 0.35; stroke-width: 0.8; stroke-linejoin: round; }
+.model .wall-solid.side-a { fill: #E7E1D5; }
+.model .wall-solid.side-b { fill: #D8D0C1; }
+.model .wall-solid.side-top { fill: #F5F1E9; }
+.model .struct-solid.side-a { fill: #D9D3C6; }
+.model .struct-solid.side-b { fill: #C9C2B3; }
+.model .struct-solid.side-top { fill: #EEE9DF; }
+/* poché: what the blade passes through is filled solid, as on a section drawing */
+.model .side-a.cut-face, .model .side-b.cut-face { fill: var(--ink); fill-opacity: 1; stroke: var(--ink); stroke-opacity: 1; }
+.model .f-wood-solid.side-a.cut-face, .model .f-wood-solid.side-b.cut-face { fill: #6B4A2B; stroke: #6B4A2B; }
+.model .f-water.side-a.cut-face, .model .f-water.side-b.cut-face { fill: #1E4FB0; stroke: #1E4FB0; }
+.model .blade { fill: none; stroke: var(--accent); stroke-width: 1.2; stroke-dasharray: 6 4; }
+.model .blade-tag { fill: var(--accent); }
+.model .blade-tag-text { fill: #FFF; font: 600 12px/1 var(--sans); text-anchor: middle; }
 
 /* ---------- callouts on each sheet, in HTML so they stay readable at any size ---------- */
 .sheet-figure { position: relative; }
@@ -514,7 +509,8 @@ input:focus, textarea:focus { outline: none; border-bottom-color: var(--paper); 
   .revisions tbody th { grid-row: 1 / span 3; font-size: 30px; }
   .revisions .rev-title, .revisions .rev-for { width: auto; }
   .revisions .rev-for::before { content: "Para: "; color: var(--muted); }
-  .section-notes { grid-template-columns: minmax(0, 1fr); }
+  .cut-layout { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .cut-control { order: -1; } /* keep the control next to the drawing while dragging */
   .faq, .contact { grid-template-columns: minmax(0, 1fr); }
   .faq .section-head { position: static; margin-bottom: 0; }
 }
@@ -530,7 +526,6 @@ input:focus, textarea:focus { outline: none; border-bottom-color: var(--paper); 
   .clash-note { transform: none; }
   .stage .layer.is-current .clash-bad, .stage .layer.is-current .clash-mark, .stage .layer.is-current .fix { animation-name: none; }
   .stage .layer.is-current .fix { stroke-dasharray: none; }
-  .viewer.nudge { animation-name: none; }
   .stage .draw { stroke-dasharray: none; transition: none; }
   .work-media { clip-path: inset(0 0 0 0 round 6px); transition: none; }
   .work-media img { transform: none; transition: none; }

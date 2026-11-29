@@ -98,23 +98,19 @@
     }
   }
 
-  // Section slider: the range input drives one CSS variable; a one-time nudge shows it can be dragged.
-  function initViewer() {
-    const viewer = $('#viewer');
-    const range = $('.viewer-range', viewer);
-    const stopNudge = () => viewer.classList.remove('nudge');
-    range.addEventListener('input', () => {
-      stopNudge();
-      viewer.style.setProperty('--cut', `${range.value}%`);
-    });
-    viewer.addEventListener('animationend', stopNudge);
+  // Live cut: the blade slides into the house once, then the reader drives it.
+  function initCut() {
+    const range = $('#cut-range');
+    const data = JSON.parse($('#cut-data').textContent);
+    if (reduced) range.value = '50';
+    const cut = window.CotaCut.mount({ scene: $('#cut-scene'), range, data });
     if (reduced) return;
     const io = new IntersectionObserver(([entry]) => {
       if (!entry.isIntersecting) return;
-      viewer.classList.add('nudge');
+      cut.slideIn(45, 1400);
       io.disconnect();
-    }, { threshold: 0.6 });
-    io.observe(viewer);
+    }, { threshold: 0.5 });
+    io.observe($('.cut-model'));
   }
 
   // The form has no backend: it opens the visitor's e-mail app with everything filled in.
@@ -140,6 +136,6 @@
   initReveal();
   initChapters();
   initExplode();
-  initViewer();
+  initCut();
   initForm();
 })();
