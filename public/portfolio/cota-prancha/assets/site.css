@@ -348,7 +348,8 @@ input:focus, textarea:focus { outline: none; border-bottom-color: var(--ink); }
 
 /* ---------- footer ---------- */
 .footer-art { display: grid; place-items: center; padding: 32px; border-bottom: 1px solid var(--line); }
-.footer-art .photo { width: min(640px, 100%); }
+.footer-art .photo { width: min(720px, 100%); }
+.photo-footer img { aspect-ratio: 16 / 9; object-fit: cover; }
 .footer-grid { display: grid; grid-template-columns: 1.3fr repeat(3, 1fr) 0.9fr; }
 .footer-grid > * { padding: 18px var(--pad) 28px; }
 .footer-grid > * + * { border-left: 1px solid var(--line); }
