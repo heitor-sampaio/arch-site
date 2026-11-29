@@ -68,11 +68,11 @@ function initLayers() {
     const clashVisible = isOn("est") && isOn("hid");
     cad.dataset.clashVisible = clashVisible;
     if (!clashVisible) {
-      message.textContent = "Ligue Estrutural e Hidrossanitário para cruzar os projetos";
+      message.textContent = "Ligue Estrutura e Hidráulica para ver o problema";
     } else if (cad.dataset.state === "clash") {
-      message.textContent = "1 interferência encontrada: tubo de esgoto atravessando a viga V2";
+      message.textContent = "Problema encontrado: o cano de esgoto atravessa uma viga de concreto";
     } else {
-      message.textContent = "0 interferências: esgoto desviado para o shaft, viga intacta";
+      message.textContent = "Resolvido no projeto: o cano desce por uma passagem própria e a viga fica inteira";
     }
   }
 
@@ -99,10 +99,10 @@ function initLayers() {
     userTookControl = true;
     const resolve = cad.dataset.state === "clash";
     cad.dataset.state = resolve ? "ok" : "clash";
-    clashButton.textContent = resolve ? "Ver sem compatibilizar" : "Compatibilizar";
+    clashButton.textContent = resolve ? "Ver o problema" : "Resolver no projeto";
     document.getElementById("clash-label").textContent = resolve
-      ? "SHAFT ✓"
-      : "ESG Ø100 × V2";
+      ? "RESOLVIDO ✓"
+      : "CANO × VIGA";
     if (resolve && !(isOn("est") && isOn("hid"))) {
       setLayer("est", true);
       setLayer("hid", true);
