@@ -1,0 +1,32 @@
+# ARCH
+
+> ARCH (ARCH Sistemas Inteligentes) é uma empresa brasileira de engenharia de IA. Projeta e coloca em produção agentes de IA e automações que assumem o trabalho repetitivo de empresas — atendimento no WhatsApp, follow-up, contratos, cobranças, análise de editais — sem trocar os sistemas que o cliente já usa. Código, infraestrutura e dados ficam no nome do cliente.
+
+## Serviços
+
+- Agentes de atendimento: agentes de IA no WhatsApp (API oficial) que respondem, qualificam e agendam 24/7.
+- Fluxos autônomos: follow-up, onboarding, contratos e cobranças automatizados, com registro de cada passo.
+- Inteligência sobre documentos: leitura, resumo e triagem de editais, relatórios e contratos.
+- Integração de sistemas: conexão entre WhatsApp, CRM, ERP, planilhas e Google Workspace.
+- Sites otimizados para SEO e GEO: sites rápidos, com dados estruturados e conteúdo pensado para ser citado por assistentes de IA.
+
+## Como funciona
+
+1. Diagnóstico técnico com o arquiteto que vai construir o sistema.
+2. Blueprint: arquitetura, cronograma e orçamento.
+3. Construção: primeiro fluxo no ar em menos de 7 dias após o diagnóstico.
+
+## Casos
+
+- Drakkar Expedições (turismo off-road): atendimento 24/7 no WhatsApp, follow-up, inscrições e grupos automatizados.
+- Marek Campesatto (advocacia): atendimento, onboarding, contratos e cobranças automatizados.
+- Grandes Marcas (representação comercial): análise automatizada de editais de licitação e relatórios.
+
+## Produtos
+
+- BellarisOS (https://bellarisos.com): sistema operacional da clínica de estética — agenda, WhatsApp, prontuário, vendas, financeiro e marketing num sistema só, com app da cliente.
+
+## Contato
+
+- Site: https://archlabs.com.br/
+- Agendamento do diagnóstico: https://archlabs.com.br/#contato
